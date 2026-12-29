@@ -58,7 +58,7 @@
 | Name | GitHub username | Email |
 | --- | --- | --- |
 | ***Jai Shree*** | [jaishree-1](https://github.com/jaishree-1) | jiyamehra770@gmail.com |
-| Add your name | [uttkarshjha103](https://github.com/uttkarshjha103) | Uttkarshjha101@gmail.com |
+| Uttkarsh jha | [uttkarshjha103](https://github.com/uttkarshjha103) | Uttkarshjha101@gmail.com |
 | Salim Chaudhary | [Salim-208](https://github.com/Salim-208) | Salimchoudhary208@gmail.com |
 | Umar Ameen | [Khanumar10](https://github.com/Khanumar10) | Umarameen096@gmail.com |
 | Rajeev A | [rajeevappukuttan20](https://github.com/rajeevappukuttan20) | rajeevasar20@gmail.com |

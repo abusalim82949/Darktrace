@@ -8,7 +8,7 @@
 | Shubham Sahu | [shubhamsahu96](https://github.com/shubhamsahu96) | golu33sahu@gmail.com |
 | Jagadeeswar M | [DeeeeJayy](https://github.com/DeeeeJayy) | djeducationalmail@gmail.com |
 | Surbhee Sharma | [cyartprojectsurbhee-stack](https://github.com/cyartprojectsurbhee-stack) | cyartprojectsurbhee@gmail.com |
-| Add your name | [Ph4ntomMesh](https://github.com/Ph4ntomMesh) | Dprathmesh1910@gmail.com |
+| Prathamesh dhawale| [Ph4ntomMesh](https://github.com/Ph4ntomMesh) | Dprathmesh1910@gmail.com |
 | Parth Batham | [Parth101025r](https://github.com/Parth101025r) | bathamparth1@gmail.com |
 
 ## Module 1
@@ -42,7 +42,7 @@
 
 | Name | GitHub username | Email |
 | --- | --- | --- |
-| Add your name | [mdkhaleelrahman2026-cyber](https://github.com/mdkhaleelrahman2026-cyber) | mdkhaleelrahman2026@gmail.com |
+| Khaleel AbdulRahman | [mdkhaleelrahman2026-cyber](https://github.com/mdkhaleelrahman2026-cyber) | mdkhaleelrahman2026@gmail.com |
 | Saksham Srivastava | [SakshamSrivastava92110](https://github.com/SakshamSrivastava92110) | sakshamsrivastava92110@gmail.com |
 | Amar Kant Yadav | [AbyssTraveler08](https://github.com/AbyssTraveler08) | princeamarkant9@gmail.com |
 | Gurpreet Singh | [Gurpr33t04](https://github.com/Gurpr33t04) | aphide04@gmail.com |
@@ -50,7 +50,7 @@
 | Manpreet Singh | [manpreet881449-arch](https://github.com/manpreet881449-arch) | manpreet.881449@gmail.com |
 | Mohammed ateeb ur rahman | [ateeb-rahman10-CSh](https://github.com/ateeb-rahman10-CS) | ateeb.rahman10@gmail.com |
 | Prakruthi R | [prakruthir-12](https://github.com/prakruthir-12) | rprakruthi04@gmail.com |
-
+| Anshu Kumari Gupta |
 ## Module 2
 
 ### Pod 1

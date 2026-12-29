@@ -89,7 +89,7 @@
 
 | Name | GitHub username | Email |
 | --- | --- | --- |
-| Add your name | [shrajana28](https://github.com/shrajana28) | shrajanashetty280@gmail.com |
+| Shrajana S Shetty | [shrajana28](https://github.com/shrajana28) | shrajanashetty280@gmail.com |
 | Abu Fahiz   | [abufahiz7-hue](https://github.com/abufahiz7-hue) | abufahiz7@gmail.com |
 | Vyankatesh Shinde | [lucifer0xf](https://github.com/lucifer0xf) | shindevyankatesh5050@gmail.com |
 | Anushka Mukherjee | [1810anushka](https://github.com/1810anushka) | 1810.anushka@gmail.com |
